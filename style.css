@@ -1,0 +1,9 @@
+/* placeholder styled css */
+
+/* Usuário logado no menu */
+.nav-user {
+    color: var(--dourado);
+    font-weight: bold;
+    margin-right: 15px;
+    display: inline-block;
+}
